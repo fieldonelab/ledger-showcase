@@ -2,6 +2,8 @@
 
 # Field One Lab Ledger
 
+[Repository diagram](docs/구조도.md)
+
 Field One Lab built this web app for its own bookkeeping, supporting documents and tax preparation. This showcase illustrates the screens and workflows we develop for small businesses. The application source is private. All screenshots use test data with fictional names, contact details and numbers. They contain no actual transactions, customer or bank account details.
 
 ![Today's tasks, monthly figures, receivables, review items and upcoming deadlines](screens/today.jpg)
